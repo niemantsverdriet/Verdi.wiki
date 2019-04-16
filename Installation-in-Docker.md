@@ -14,7 +14,7 @@ This command will start a debian image and open terminal access to it. Now execu
 
 You can now open the app on localhost. Open the following address in your browser:
 
-[https://localhost:3000](https://localhost:3000)
+[http://localhost:3000](http://localhost:3000)
 
 Now log in with the default admin account:
 
