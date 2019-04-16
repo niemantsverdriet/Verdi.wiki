@@ -18,3 +18,5 @@ You can now open the app on localhost. Open the following address in your browse
 
 Now log in with the default admin account:
 
+* Log in with the default admin account
+
